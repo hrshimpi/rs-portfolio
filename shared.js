@@ -25,8 +25,6 @@ ${preloaderHTML}
     <button class="lang-btn" data-l="mr">मराठी</button>
   </div>
   <div class="contact-strip">
-    <a href="tel:18002099090" data-i18n="top.tollfree">1800-209-9090 (Toll Free)</a>
-    <a href="https://wa.me/918976862090" target="_blank" data-i18n="top.whatsapp">WhatsApp: 8976862090</a>
     <a href="https://licindia.in/branch" target="_blank" data-i18n="top.branch">Branch Locator</a>
     <a href="https://ebiz.licindia.in/D2CPM/#DirectPay" target="_blank" data-i18n="top.pay">Pay Premium</a>
   </div>
@@ -109,9 +107,7 @@ var footerHTML = `
     </div>
     <div class="footer-col">
       <h5 data-i18n="footer.contact">Contact</h5>
-      <a href="tel:18002099090" data-i18n="top.tollfree">1800-209-9090 (Toll Free)</a>
       <a href="tel:+912268276827">+91-22-6827-6827</a>
-      <a href="https://wa.me/918976862090" data-i18n="footer.whatsapp">WhatsApp Support</a>
       <a href="https://licindia.in/en/web/guest/grievances" target="_blank" data-i18n="footer.grievance">Grievance Redressal</a>
       <a href="https://licindia.in/privacy-policy" target="_blank" data-i18n="footer.privacy">Privacy Policy</a>
       <a href="https://licindia.in/terms-conditions" target="_blank" data-i18n="footer.terms">Terms & Conditions</a>
