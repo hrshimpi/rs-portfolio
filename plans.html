@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LIC Insurance Plans - Simple Guidance</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="shared.js"></script>
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html" data-i18n="common.home">Home</a><span>/</span><span data-i18n="nav.plans">LIC Plans</span></div>
+  <h1 data-i18n="plans.heroTitle">LIC Insurance Plans</h1>
+  <p data-i18n="plans.heroText">Choose a policy with simple guidance from your Development Officer.</p>
+</div>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag" data-i18n="plans.tag">Plan Guidance</div>
+      <h2 data-i18n="plans.title">Find the Right Plan for Your Family</h2>
+      <p data-i18n="plans.text">We explain LIC policies in plain language so you can compare protection, savings, pension, and child planning options.</p>
+    </div>
+
+    <div class="plans-filter">
+      <button class="pf-btn active" data-cat="all" data-i18n="plans.filterAll">All Plans</button>
+      <button class="pf-btn" data-cat="term" data-i18n="plan.term">Term Plans</button>
+      <button class="pf-btn" data-cat="endowment" data-i18n="plan.endowment">Endowment Plans</button>
+      <button class="pf-btn" data-cat="moneyback" data-i18n="plan.moneyback">Money Back Plans</button>
+      <button class="pf-btn" data-cat="pension" data-i18n="plan.pension">Pension Plans</button>
+      <button class="pf-btn" data-cat="micro" data-i18n="plan.micro">Micro Insurance</button>
+    </div>
+
+    <div class="plans-grid" id="plansGrid">
+      <div class="plan-card reveal" data-cat="term" id="term">
+        <div class="plan-header"><div class="plan-tag" data-i18n="home.termTag">Term Plan</div><h3 data-i18n="plans.termTitle">Protection Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.termText">Useful when a family needs high life cover at an affordable premium.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.termF1">Life cover for family protection</div>
+            <div class="plan-feat" data-i18n="plans.termF2">Simple premium options</div>
+            <div class="plan-feat" data-i18n="plans.termF3">Good for income protection planning</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/term-assurance-plans" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card reveal" data-cat="endowment" id="endowment">
+        <div class="plan-header"><div class="plan-tag" data-i18n="home.endowmentTag">Endowment</div><h3 data-i18n="plans.endowmentTitle">Savings Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.endowmentText">Suitable for people who want life cover along with disciplined long-term savings.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.endowmentF1">Life cover plus maturity benefit</div>
+            <div class="plan-feat" data-i18n="plans.endowmentF2">Useful for planned goals</div>
+            <div class="plan-feat" data-i18n="plans.endowmentF3">Loan facility may be available</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/endowment-plans" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card reveal" data-cat="moneyback" id="moneyback">
+        <div class="plan-header"><div class="plan-tag" data-i18n="home.moneybackTag">Money Back</div><h3 data-i18n="plans.moneybackTitle">Money Back Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.moneybackText">Useful when you want periodic payouts during the policy term along with life cover.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.moneybackF1">Periodic survival benefits</div>
+            <div class="plan-feat" data-i18n="plans.moneybackF2">Life cover continues during term</div>
+            <div class="plan-feat" data-i18n="plans.moneybackF3">Helpful for future expenses</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/money-back-plans" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card reveal" data-cat="pension" id="pension">
+        <div class="plan-header"><div class="plan-tag" data-i18n="home.pensionTag">Pension</div><h3 data-i18n="plans.pensionTitle">Pension Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.pensionText">Designed for retirement planning and regular pension needs after working years.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.pensionF1">Regular pension options</div>
+            <div class="plan-feat" data-i18n="plans.pensionF2">Single or deferred options may be available</div>
+            <div class="plan-feat" data-i18n="plans.pensionF3">Useful for retirement security</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/pension-plan" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card reveal" data-cat="endowment">
+        <div class="plan-header"><div class="plan-tag" data-i18n="plans.childTag">Child Plan</div><h3 data-i18n="plans.childTitle">Child Future Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.childText">Helpful for education, marriage, and future goals for children.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.childF1">Goal-based savings</div>
+            <div class="plan-feat" data-i18n="plans.childF2">Protection for family planning</div>
+            <div class="plan-feat" data-i18n="plans.childF3">Maturity benefits for future needs</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/endowment-plans" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="plan-card reveal" data-cat="micro" id="micro">
+        <div class="plan-header"><div class="plan-tag" data-i18n="plan.micro">Micro Insurance</div><h3 data-i18n="plans.microTitle">Micro & Basic Cover Plans</h3></div>
+        <div class="plan-body">
+          <p data-i18n="plans.microText">Simple and affordable options for basic life insurance needs.</p>
+          <div class="plan-features">
+            <div class="plan-feat" data-i18n="plans.microF1">Easy to understand</div>
+            <div class="plan-feat" data-i18n="plans.microF2">Suitable for basic protection</div>
+            <div class="plan-feat" data-i18n="plans.microF3">Helpful for first-time policyholders</div>
+          </div>
+          <div class="plan-actions">
+            <a href="https://licindia.in/en/web/guest/micro-insurance-plans" target="_blank" class="plan-btn-sm plan-btn-primary" data-i18n="common.licOfficial">LIC Official</a>
+            <a href="contact.html" class="plan-btn-sm plan-btn-outline" data-i18n="common.getQuote">Get Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:40px;padding:28px;background:var(--grey);border-radius:10px">
+      <h3 style="color:var(--navy);margin-bottom:10px" data-i18n="plans.helpTitle">Need Help Choosing?</h3>
+      <p style="color:var(--text2);margin-bottom:20px" data-i18n="plans.helpText">Share your age, goal, family needs, and budget. We will guide you toward suitable LIC options.</p>
+      <a href="contact.html" class="btn-gold" data-i18n="plans.helpBtn">Talk to Your Development Officer →</a>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
